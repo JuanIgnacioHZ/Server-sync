@@ -138,7 +138,7 @@ def sincronizar_directorios(args, config):
               "sincronizan todas.")
         a_sync = [i for i in directorios.keys()]  # Se toman todos los id's
     else:   # El caso intersante: se indican unos cuantos
-        a_sync = args.rutas   # Aquí había un bug, tiene que igualarse
+        a_sync = args.directorios   # Aquí había un bug, tiene que igualarse
                                     # la lista, no sólo el primer elemento
 
         # Con la lista de rutas ingresados, se valida si los rutas

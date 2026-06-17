@@ -1,7 +1,7 @@
 # Basic-server-sync
 Script for syncing directories between my home server and local devices
 
-It was developed a few years back to let me work on different devices.
+It was developed a many years ago to let me work on different devices.
 
 It runs on Linux and relies on ssh and rsync for the security and data transfer.
 
